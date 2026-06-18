@@ -35,7 +35,7 @@ function App() {
         id="app-header"
       >
         {/* Background gradient */}
-        <div className="absolute inset-0 bg-gradient-to-br from-accent-primary/8 via-surface-primary to-accent-secondary/5" />
+        <div className="absolute inset-0 bg-linear-to-br from-accent-primary/8 via-surface-primary to-accent-secondary/5" />
 
         {/* Floating orbs */}
         <div className="absolute -top-20 -right-20 w-64 h-64 rounded-full bg-accent-primary/5 blur-3xl" />
@@ -55,7 +55,7 @@ function App() {
                 <span className="text-accent-primary">Products</span>
               </h1>
             </div>
-            <p className="text-text-secondary text-sm sm:text-base flex items-center gap-1.5 ml-[52px]">
+            <p className="text-text-secondary text-sm sm:text-base flex items-center gap-1.5 ml-13">
               <Sparkles size={14} className="text-accent-secondary" />
               Discover amazing products from every category
             </p>
